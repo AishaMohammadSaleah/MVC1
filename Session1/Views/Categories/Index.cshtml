@@ -1,0 +1,17 @@
+﻿<!Doctype html>
+<html>
+<head>
+
+</head>
+<body>
+    <h1> Disply All Categories </h1>
+    <ul>
+        @foreach (var category in Model)
+        {
+            <li>@category.Name <a href="/Categories/Details/@category.Id"> Details</a> </li>
+        }
+    </ul>
+</body>
+</html>
+
+
